@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mounika Chitturi — AI & Data Science student portfolio">
+  <title>Mounika Chitturi | AI & Data Science</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="grid-bg"></div>
+
+  <header class="nav">
+    <a class="brand" href="#home">M<span>.</span></a>
+    <nav id="nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="edit-btn" id="themeToggle" type="button">☀ Light</button><button class="edit-btn" id="openEditor">✦ Edit Portfolio</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-left reveal">
+        <div class="availability"><i></i> Open to internship opportunities</div>
+        <p class="kicker">HELLO, I'M</p>
+        <h1 id="displayName">Mounika <em>Chitturi</em></h1>
+        <h2 id="displayTitle">AI & Data Science Student</h2>
+        <p class="hero-desc" id="displayIntro">Motivated Computer Science student passionate about Artificial Intelligence, Data Science, and building practical technology that solves real-world problems.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn primary">Explore Projects <span>↗</span></a>
+          <a href="#contact" class="btn ghost">Let's Connect</a>
+        </div>
+        <div class="quick-links">
+          <a id="githubTop" href="https://github.com/" target="_blank">GitHub ↗</a>
+          <a id="linkedinTop" href="https://www.linkedin.com/in/chitturi-mounika-67aa28336" target="_blank">LinkedIn ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-right reveal">
+        <div class="halo"></div>
+        <div class="photo-frame">
+          <img src="assets/profile.png" alt="Mounika Chitturi professional headshot" id="profilePhoto">
+        </div>
+        <div class="float-chip chip-one"><b>AI</b><span>Artificial Intelligence</span></div>
+        <div class="float-chip chip-two"><b>DS</b><span>Data Science</span></div>
+        <div class="stat-chip"><strong>3rd</strong><small>Year B.Tech</small></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-head reveal"><span>01 / ABOUT</span><h2>Curious mind.<br><em>Practical builder.</em></h2></div>
+      <div class="about-layout">
+        <div class="about-copy reveal">
+          <p id="aboutText1">I’m a 3rd-year B.Tech Computer Science student specializing in <strong>Artificial Intelligence and Data Science</strong>. I enjoy learning by building and exploring how AI and software can be applied to everyday problems.</p>
+          <p id="aboutText2">My current focus is strengthening my programming, data analysis, machine learning, and problem-solving skills while preparing for internship opportunities.</p>
+          <div class="metrics"><div><b>03</b><span>Projects</span></div><div><b>AI + DS</b><span>Specialization</span></div><div><b>∞</b><span>Learning mindset</span></div></div>
+        </div>
+        <div class="about-card reveal">
+          <div class="card-symbol">✦</div>
+          <p class="card-label">CURRENT GOAL</p>
+          <h3>Learn. Build. Contribute.</h3>
+          <p>Looking for internship opportunities where I can apply my technical knowledge, learn from experienced teams, and contribute to meaningful products.</p>
+          <div class="pill-row"><span>Problem Solving</span><span>Teamwork</span><span>Continuous Learning</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-head reveal"><span>02 / SKILLS</span><h2>A toolkit built<br><em>one project at a time.</em></h2></div>
+      <div class="skills">
+        <article class="skill reveal"><div class="icon">Py</div><h3>Python</h3><p>Programming, data handling & ML workflows</p><div class="line"><i style="width:84%"></i></div></article>
+        <article class="skill reveal"><div class="icon">&lt;/&gt;</div><h3>HTML & CSS</h3><p>Responsive, clean web interfaces</p><div class="line"><i style="width:78%"></i></div></article>
+        <article class="skill reveal"><div class="icon">ML</div><h3>Machine Learning</h3><p>Classification, training & evaluation</p><div class="line"><i style="width:72%"></i></div></article>
+        
+        <article class="skill reveal"><div class="icon">DSA</div><h3>DSA</h3><p>Algorithms, graphs, trees & problem solving</p><div class="line"><i style="width:68%"></i></div></article>
+        <article class="skill reveal"><div class="icon">Git</div><h3>Git & GitHub</h3><p>Version control & project collaboration</p><div class="line"><i style="width:66%"></i></div></article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-head reveal"><span>03 / PROJECTS</span><h2>Selected work &<br><em>experiments.</em></h2></div>
+      <div class="project-grid">
+        <article class="project featured reveal"><div class="project-meta"><span>01</span><b>AI / ML</b></div><h3>Heart Disease Prediction</h3><p>Machine learning classification project that predicts heart disease risk from patient features with a Flask-based web interface.</p><div class="tags"><span>Python</span><span>Scikit-learn</span><span>Flask</span></div><a class="project-link" data-project="heart" href="#" target="_blank">Project ↗</a></article>
+        <article class="project reveal"><div class="project-meta"><span>02</span><b>GEN AI</b></div><h3>Intelligent AI Assistant</h3><p>Gemini-powered conversational AI assistant with chat history, conversation management, voice interaction, typing indicators, and a responsive dark-theme interface.</p><div class="tags"><span>Python</span><span>AI</span><span>Gemini</span></div><a class="project-link live-link" data-project="chatbot" href="https://intelligent-ai-assistant-kzo8.onrender.com" target="_blank" rel="noopener">View Live Project ↗</a></article>
+        <article class="project reveal"><div class="project-meta"><span>03</span><b>DATA / WEB</b></div><h3>Local vs Online Price Comparator</h3><p>Compares nearby store and online prices while considering delivery time and travel cost to suggest the better option.</p><div class="tags"><span>Python</span><span>Data</span><span>Web</span></div><a class="project-link" data-project="price" href="#" target="_blank">Project ↗</a></article>
+
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="section-head reveal"><span>04 / EDUCATION</span><h2>Building the<br><em>foundation.</em></h2></div>
+      <div class="timeline">
+        <article class="timeline-item reveal"><div class="year">CURRENT</div><div class="dot"></div><div><h3>B.Tech — Computer Science</h3><h4>AI & Data Science Specialization</h4><p>KIET Group of Institutions</p></div></article>
+        <article class="timeline-item reveal"><div class="year">FOCUS</div><div class="dot"></div><div><h3>Artificial Intelligence & Data Science</h3><p>Machine Learning · Data Analysis · DSA · Web Development</p></div></article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-box reveal">
+        <div><span class="kicker">05 / CONTACT</span><h2>Let’s create something<br><em>meaningful.</em></h2><p>Open to internships, collaborations, and opportunities to learn and contribute.</p></div>
+        <div class="contact-list">
+          <a id="emailLink" href="mailto:your-email@example.com"><small>EMAIL</small><strong id="displayEmail">your-email@example.com ↗</strong></a>
+          <a id="linkedinLink" href="https://www.linkedin.com/in/chitturi-mounika-67aa28336" target="_blank"><small>LINKEDIN</small><strong>Connect with me ↗</strong></a>
+          <a id="githubLink" href="https://github.com/" target="_blank"><small>GITHUB</small><strong>See my code ↗</strong></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>© <span id="year"></span> Mounika Chitturi</span><span>Built with HTML · CSS · JavaScript</span></footer>
+
+  <!-- EDITOR -->
+  <div class="modal-backdrop" id="editorModal">
+    <div class="editor">
+      <button class="close" id="closeEditor">×</button>
+      <div class="editor-head"><span>PORTFOLIO EDITOR</span><h2>Update your details</h2><p>Changes are saved in this browser using local storage.</p></div>
+      <form id="editorForm">
+        <div class="form-grid">
+          <label>Full name<input id="fName" type="text" placeholder="Mounika Chitturi"></label>
+          <label>Professional title<input id="fTitle" type="text" placeholder="AI & Data Science Student"></label>
+          <label>Email<input id="fEmail" type="email" placeholder="you@example.com"></label>
+          <label>GitHub URL<input id="fGithub" type="url" placeholder="https://github.com/username"></label>
+          <label>LinkedIn URL<input id="fLinkedin" type="url" placeholder="https://linkedin.com/in/username"></label>
+          <label>Resume URL <small>(optional)</small><input id="fResume" type="url" placeholder="https://..."></label>
+        </div>
+        <label>Hero introduction<textarea id="fIntro" rows="3"></textarea></label>
+        <div class="editor-projects">
+          <h3>Project links</h3>
+          <div class="form-grid">
+            <label>Heart Disease<input id="pHeart" type="url" placeholder="GitHub project URL"></label>
+            <label>K-Hub Chatbot<input id="pChatbot" type="url" placeholder="GitHub project URL"></label>
+            <label>Price Comparator<input id="pPrice" type="url" placeholder="GitHub project URL"></label>
+            <label>Steiner Tree<input id="pSteiner" type="url" placeholder="GitHub project URL"></label>
+            <label>Student EDA<input id="pEda" type="url" placeholder="GitHub project URL"></label>
+          </div>
+        </div>
+        <div class="editor-actions"><button type="button" class="reset" id="resetData">Reset</button><button class="save" type="submit">Save Changes ✓</button></div>
+      </form>
+      <div class="save-note" id="saveNote">Saved ✓</div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
